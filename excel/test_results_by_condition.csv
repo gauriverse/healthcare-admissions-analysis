@@ -1,0 +1,7 @@
+"medical_condition","tests","abnormal_pct","normal_pct","inconclusive_pct"
+"Arthritis","9207","34.2","32.5","33.2"
+"Diabetes","9197","34.0","33.3","32.8"
+"Obesity","9127","34.0","33.1","32.9"
+"Cancer","9121","33.8","33.0","33.2"
+"Asthma","9077","32.7","34.3","33.0"
+"Hypertension","9131","32.5","34.0","33.5"
